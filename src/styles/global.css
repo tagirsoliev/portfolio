@@ -1,1 +1,8 @@
 @import "tailwindcss";
+
+/* Fonts come from the Fonts API (astro.config.mjs); here they become Tailwind classes:
+   font-sans — Exo 2 (dark theme), font-serif — PT Serif (light theme). */
+@theme inline {
+  --font-sans: var(--font-exo-2);
+  --font-serif: var(--font-pt-serif);
+}

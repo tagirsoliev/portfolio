@@ -1,17 +1,12 @@
 ---
-import "../styles/global.css";
+import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<html lang="ru">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Тагир Солиев — Full Stack разработчик</title>
-	</head>
-	<body>
-		<h1 class="p-8 text-4xl font-bold text-orange-400">Astro</h1>
-	</body>
-</html>
+<BaseLayout
+  lang="ru"
+  title="Тагир Солиев — Full Stack разработчик"
+  description="Портфолио Full Stack разработчика: проекты, навыки и роадмап обучения."
+>
+  <h1 class="p-8 text-4xl font-bold text-orange-400">Солиев | dev</h1>
+  <p class="px-8 font-serif text-xl">Светлая тема — PT Serif</p>
+</BaseLayout>

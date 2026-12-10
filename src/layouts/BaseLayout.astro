@@ -1,0 +1,30 @@
+---
+import { Font } from "astro:assets";
+import "../styles/global.css";
+
+interface Props {
+  lang: "ru" | "en";
+  title: string;
+  description: string;
+}
+
+const { lang, title, description } = Astro.props;
+// Only the dark-theme font is preloaded: dark is the default theme, the light font loads on demand.
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <Font cssVariable="--font-exo-2" preload />
+    <Font cssVariable="--font-pt-serif" />
+  </head>
+  <body class="font-sans">
+    <slot />
+  </body>
+</html>
