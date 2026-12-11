@@ -1,0 +1,27 @@
+---
+import ProjectCard from "./ProjectCard.astro";
+---
+
+<section id="projects" aria-labelledby="projects-title">
+  <h2 id="projects-title">Проекты</h2>
+
+  {/* TODO(owner): filter buttons from the projects data; clicking one shows only matching cards, aria-pressed marks the active one */}
+  <div role="group" aria-label="Фильтр по навыкам">
+    <button type="button" aria-pressed="true">Все</button>
+    <button type="button" aria-pressed="false">Навык</button>
+  </div>
+
+  <div role="group" aria-label="Фильтр по годам">
+    <button type="button" aria-pressed="true">Все</button>
+    <button type="button" aria-pressed="false">Год</button>
+  </div>
+
+  <ul>
+    {/* TODO(owner): one <li><ProjectCard /></li> per project from the projects data */}
+    <li>
+      <ProjectCard title="Название" tags={["Тег"]}>
+        <p>Описание проекта.</p>
+      </ProjectCard>
+    </li>
+  </ul>
+</section>

@@ -1,5 +1,10 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Hero from "../components/Hero.astro";
+import Skills from "../components/Skills.astro";
+import Projects from "../components/Projects.astro";
+import About from "../components/About.astro";
+import Contacts from "../components/Contacts.astro";
 ---
 
 <BaseLayout
@@ -7,6 +12,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   title="Тагир Солиев — Full Stack разработчик"
   description="Портфолио Full Stack разработчика: проекты, навыки и роадмап обучения."
 >
-  <h1 class="p-8 text-4xl font-bold text-orange-400">Солиев | dev</h1>
-  <p class="px-8 font-serif text-xl">Светлая тема — PT Serif</p>
+  <Hero />
+  <Skills />
+  <Projects />
+  <About />
+  <Contacts />
 </BaseLayout>

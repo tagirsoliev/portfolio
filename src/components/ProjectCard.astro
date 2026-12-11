@@ -1,0 +1,30 @@
+---
+interface Props {
+  title: string;
+  tags: string[];
+  demoUrl?: string;
+  codeUrl?: string;
+}
+
+const { title, tags, demoUrl, codeUrl } = Astro.props;
+---
+
+<article>
+  <h3>
+    {title}
+  </h3>
+
+  <slot />
+
+  <ul>
+    {tags.map((tag) => (
+      <li>{tag}</li>
+    ))}
+  </ul>
+
+  <div>
+    { demoUrl && (<a href={demoUrl} target="_blank" rel="noopener">Демо</a>)}
+
+    { codeUrl && (<a href={codeUrl} target="_blank" rel="noopener">Код</a>) }
+  </div>
+</article>
