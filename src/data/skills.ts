@@ -21,63 +21,63 @@ type Skill = {
 };
 
 export const skills = {
-  Astro: {
+  astro: {
     name: "Astro",
     icon: iconAstro,
   },
-  CSS: {
+  css: {
     name: "CSS",
     icon: iconCss,
   },
-  HTML5: {
-    name: "HTML5",
+  html: {
+    name: "HTML",
     icon: iconHtml,
   },
-  Git: {
+  git: {
     name: "Git",
     icon: iconGit,
   },
-  JavaScript: {
+  javascript: {
     name: "JavaScript",
     icon: iconJavascript,
   },
-  React: {
+  react: {
     name: "React",
     icon: iconReact,
   },
-  Tailwind: {
-    name: "Tailwind CSS",
+  tailwind: {
+    name: "Tailwind",
     icon: iconTailwind,
   },
-  TypeScript: {
+  typescript: {
     name: "TypeScript",
     icon: iconTypescript,
   },
-  Vite: {
+  vite: {
     name: "Vite",
     icon: iconVite,
   },
-  Nextjs: {
+  nextjs: {
     name: "Next.js",
     icon: iconNextjs,
   },
-  Nodejs: {
+  nodejs: {
     name: "Node.js",
     icon: iconNodejs,
   },
-  Docker: {
+  docker: {
     name: "Docker",
     icon: iconDocker,
   },
-  NestJS: {
+  nestjs: {
     name: "NestJS",
     icon: iconNestjs,
   },
-  PostgreSQL: {
+  postgresql: {
     name: "PostgreSQL",
     icon: iconPostgresql,
   },
-  Linux: {
+  linux: {
     name: "Linux",
     icon: iconLinux,
   },
